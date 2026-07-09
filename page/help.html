@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help & Support - Wooting</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/help.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="module" src="../js/app.js"></script>
+    <script type="module" src="../js/help.js"></script>
+    <link rel="icon" type="image/x-icon" href="https://wooting-website.ams3.cdn.digitaloceanspaces.com/general-assets/apple-touch-icon.png">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a class="logo" href="home.html">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAJZjJdJtkR9m7j3jKHEfrAJFRiEHoD13-bSFAEup9lPosr4nT8ltmrNs&s=10" style="width: 55px; height: 55px; margin:-20px;" alt="Wooting Keyboards">
+            </a>
+        </div>
+        <div class="header-right">
+            <a href="home.html" class="nav-btn">Home</a>
+            <a href="products.html" class="nav-btn">Products</a>
+            <a href="help.html" class="nav-btn">Support</a>
+        </div>
+        <div class="search-section">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="search-input" placeholder="Search product...">
+            </div>
+        </div>
+        <div class="header-right">
+            <button id="cart-btn" class="nav-btn cart-btn-wrapper">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cart-count" class="cart-badge">0</span>
+            </button>
+            <button id="logout-btn" class="nav-btn logout-btn">Log out</button>
+        </div>
+    </header>
+
+    <main class="help-main">
+
+        <section class="help-hero">
+            <h1 class="help-hero-title">How can we help?</h1>
+            <p class="help-hero-desc">Find quick answers about accounts, purchases, Wooting products, and Wootility software.</p>
+            <div class="help-search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="help-search" placeholder="Search frequently asked questions...">
+            </div>
+        </section>
+
+        <section class="help-categories">  
+            <a href="#" class="help-category-card" data-category="account">
+                <div class="category-icon"><i class="fa-solid fa-user"></i></div>
+                <h3>Account</h3>
+                <p>Registration, login, and security</p>
+            </a>
+            <a href="#" class="help-category-card" data-category="shopping">
+                <div class="category-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                <h3>Shopping</h3>
+                <p>Cart, checkout, and orders</p>
+            </a>
+            <a href="#" class="help-category-card" data-category="products">
+                <div class="category-icon"><i class="fa-regular fa-keyboard"></i></div>
+                <h3>Products</h3>
+                <p>Keyboards, switches, and accessories</p>
+            </a>
+            <a href="#" class="help-category-card" data-category="wootility">
+                <div class="category-icon"><i class="fa-solid fa-sliders"></i></div>
+                <h3>Wootility</h3>
+                <p>Settings, profiles, and RGB</p>
+            </a>
+        </section>
+
+        <section class="help-guides">
+            <a href="../index.html" class="guide-card">
+                <span class="guide-icon"><i class="fa-solid fa-right-to-bracket"></i></span>
+                <h3>Login & Register</h3>
+                <p>Create a new account or log in using email or Google to access the store.</p>
+                <span class="guide-link">Go to login page <i class="fa-solid fa-arrow-right"></i></span>
+            </a>
+            <a href="products.html" class="guide-card">
+                <span class="guide-icon"><i class="fa-solid fa-store"></i></span>
+                <h3>Product Catalog</h3>
+                <p>Explore analog keyboards, Hall Effect switches, and accessories. Filter by category easily.</p>
+                <span class="guide-link">View products <i class="fa-solid fa-arrow-right"></i></span>
+            </a>
+            <a href="home.html" class="guide-card">
+                <span class="guide-icon"><i class="fa-solid fa-house"></i></span>
+                <h3>Home</h3>
+                <p>Latest news, featured products, and an introduction to Wootility v5 on the homepage.</p>
+                <span class="guide-link">Back to homepage <i class="fa-solid fa-arrow-right"></i></span>
+            </a>
+        </section>
+
+        <section class="help-faq-section" id="faq-section">
+            <h2 class="help-section-title">
+                <span class="title-icon"><i class="fa-solid fa-circle-question"></i></span>
+                Frequently Asked Questions
+            </h2>
+
+            <div class="faq-list">
+
+                <div class="faq-item" data-category="account">
+                    <button class="faq-question" type="button">
+                        <span><span class="faq-tag">Account</span> How do I register a new account?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Go to the <a href="register.html">Register</a> page, enter your email and password (minimum 6 characters), confirm your password, and click "Create Account". You can also quick log in using Google from the <a href="../index.html">Login</a> page.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="account">
+                    <button class="faq-question" type="button">
+                        <span><span class="faq-tag">Account</span> I forgot my password, what should I do?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Currently, you can log in with Google if you have previously linked it. To reset your email password, please contact support via Discord or email — we will guide you through account recovery.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="account">
+                    <button class="faq-question" type="button">
+                        <span><span class="faq-tag">Account</span> Why am I being redirected to the login page?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>The home and shopping pages require authentication. If your login session expires or you haven't logged in yet, the system will automatically redirect you to the login page. Please log in again to continue.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="shopping">
+                    <button class="faq-question" type="button">
+                        <span><span class="faq-tag">Shopping</span> How do I add products to the cart?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>On the home or Products page, click the "Add to Cart" button on the product card. The cart will automatically open for verification. You can reopen the cart at any time using the cart icon on the navigation bar.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="shopping">
+                    <button class="faq-question" type="button">
+                        <span><span class="faq-tag">Shopping</span> Is the cart saved when I close my browser?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes. The cart is saved in the browser (localStorage), so it remains when you return, as long as you do not clear your browser data. The product count is shown on the cart badge next to the cart icon.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="shopping">
+                    <button class="faq-question" type="button">
+                        <span><span class="faq-tag">Shopping</span> How do I change quantities or remove products?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Open the cart, use the <strong>+</strong> and <strong>−</strong> buttons to increase or decrease the quantity. Click the trash icon to remove a product from the cart. The total amount updates automatically in real-time.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="shopping">
+                    <button class="faq-question" type="button">
+                        <span><span class="faq-tag">Shopping</span> How does the "Proceed to Checkout" button work?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>This is an order confirmation step in the demo version. Full online payment features will be added in upcoming updates. Currently, you can contact support for ordering assistance.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="products">
+                    <button class="faq-question" type="button">
+                        <span><span class="faq-tag">Products</span> What is Hall Effect?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Hall Effect is a magnetic sensing technology used in Wooting switches, allowing real-time measurement of keypress depth. This gives you Rapid Trigger, adjustable actuation points, and analog sensitivity — a massive advantage in esports gaming.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="products">
+                    <button class="faq-question" type="button">
+                        <span><span class="faq-tag">Products</span> How do I search for products?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Use the search box on the navigation bar. Results filter by product name instantly on the homepage. On the <a href="products.html">Products</a> page, you can further filter by categories: Keyboards, Switches & Parts, or Accessories.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="products">
+                    <button class="faq-question" type="button">
+                        <span><span class="faq-tag">Products</span> Why does a product show "Contact" instead of a price?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Some products do not have a price configured in the system (Firestore) yet. In this case, the website displays "Contact" instead of an amount. You can still add it to the cart — the price will update once data is complete.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="wootility">
+                    <button class="faq-question" type="button">
+                        <span><span class="faq-tag">Wootility</span> What is Wootility?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Wootility v5 is the official configuration software for Wooting keyboards. You can create profiles, fine-tune actuation, adjust Rapid Trigger, save settings to the keyboard, and design RGB effects. A lightweight web version is available, requiring no installation.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="wootility">
+                    <button class="faq-question" type="button">
+                        <span><span class="faq-tag">Wootility</span> How does Rapid Trigger work?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Rapid Trigger activates and resets keys based on travel distance motion rather than a fixed point. The key responds faster when you release and press down again — highly useful for counter-strafing in Valorant, CS2, and games requiring fast reflexes.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="wootility">
+                    <button class="faq-question" type="button">
+                        <span><span class="faq-tag">Wootility</span> Are settings saved on the keyboard?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes. Wootility allows you to save profiles directly to the keyboard's on-board memory. You can take your keyboard to another computer without reinstalling everything — simply open Wootility Web or the desktop app to sync.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="no-results" id="no-results">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <p>No matching questions found. Try another keyword or contact support below.</p>
+            </div>
+        </section>
+
+        <section class="help-contact">
+            <h2>Still need help?</h2>
+            <p>The Wooting team is ready to assist you via Discord or email. Average response time is within 24 hours.</p>
+            <div class="help-contact-actions">
+                <a href="https://discord.gg/wooting" target="_blank" rel="noopener" class="btn-help-primary">
+                    <i class="fa-brands fa-discord"></i> Discord Support
+                </a>
+                <a href="mailto:support@wooting.io" class="btn-help-outline">
+                    <i class="fa-solid fa-envelope"></i> Send email
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fa-solid fa-cart-shopping"></i> Your Cart</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div id="cart-items" class="cart-items-container"></div>
+            <div class="cart-summary">
+                <p>Total payment: <strong id="total-price">0đ</strong></p>
+                <button class="btn-checkout">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

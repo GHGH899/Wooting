@@ -1,0 +1,143 @@
+/* Reset định dạng cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Nền sáng tinh tế */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #222222;
+}
+
+/* Khung bọc form màu Trắng tinh khôi */
+.container {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 40px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05), 
+                0 1px 3px rgba(0, 0, 0, 0.01);
+}
+
+h2 {
+    font-size: 26px;
+    margin-bottom: 8px;
+    color: #111111;
+    text-align: center;
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Khung chứa ô Input và Icon */
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ffc400; /* VÀNG SÁNG CHỦ ĐẠO */
+    font-size: 16px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px 15px 15px 45px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    color: #111111;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.3s;
+}
+
+/* Hiệu ứng khi focus ô input */
+.input-group input:focus {
+    border-color: #ffc400;
+    background: #ffffff;
+    box-shadow: 0 0 10px rgba(255, 196, 0, 0.25);
+}
+
+/* NÚT SUBMIT VÀNG SÁNG CHỮ ĐEN CỰC SẮC NÉT */
+.btn-submit {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(90deg, #ffc400 0%, #ffa000 100%);
+    border: none;
+    border-radius: 8px;
+    color: #111111; /* Chữ tối để nổi bật trên nền vàng */
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-submit:hover {
+    box-shadow: 0 6px 20px rgba(255, 196, 0, 0.4);
+    transform: translateY(-2px);
+}
+
+.btn-submit:active {
+    transform: translateY(0);
+}
+
+/* Nút Đăng nhập Google viền vàng */
+.google-btn {
+    margin-top: 15px;
+    background: #ffffff;
+    color: #333333;
+    border: 1.5px solid #ffc400;
+}
+
+.google-btn:hover {
+    box-shadow: 0 4px 12px rgba(255, 196, 0, 0.15);
+    background: #fffdf5;
+}
+
+.google-btn i {
+    color: #db4437;
+    font-size: 18px;
+}
+
+/* Link điều hướng đăng nhập / đăng ký */
+.auth-redirect {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 14px;
+    color: #555555;
+}
+
+.auth-redirect a {
+    color: #e5b000;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.auth-redirect a:hover {
+    text-decoration: underline;
+    color: #ffc400;
+}

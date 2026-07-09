@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wooting 60HE v2 - Analog Mechanical Keyboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="module" src="../js/app.js"></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a class="logo" href="../index.html">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAJZjJdJtkR9m7j3jKHEfrAJFRiEHoD13-bSFAEup9lPosr4nT8ltmrNs&s=10" style="width: 55px; height: 55px; margin:-20px;" alt="Wooting Keyboards">
+            </a>
+        </div>
+        <div class="header-right">
+            <a href="home.html" class="nav-btn">Home</a>
+            <a href="products.html" class="nav-btn">Products</a>
+            <a href="help.html" class="nav-btn">Support</a>
+        </div>
+        <div class="search-section">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="search-input" placeholder="Search...">
+            </div>
+        </div>
+        <div class="header-right">
+            <button id="cart-btn" class="nav-btn cart-btn-wrapper">
+                 <i class="fa-solid fa-cart-shopping"></i>
+                 <span id="cart-count" class="cart-badge">0</span>
+            </button>
+            <button id="logout-btn" class="nav-btn logout-btn">Log out</button>
+        </div>
+    </header>
+
+    <main class="pd-main-container">
+        <section class="pd-split-hero">
+            
+            <div class="pd-info-container">
+                <div class="pd-tag">In Stock</div>
+                <h1 class="pd-title">Wooting 60HE v2</h1>
+                <p class="pd-subtitle">The analog mechanical keyboard that gives you the ultimate competitive edge through true Hall Effect switch technology.</p>
+                
+                <div class="pd-price-wrap">
+                    <span class="pd-price">$174.99</span>
+                    <span class="pd-shipping"><i class="fa-solid fa-truck-fast"></i> Ships within 3-5 days</span>
+                </div>
+
+                <div class="pd-features-quick">
+                    <ul>
+                        <li><i class="fa-solid fa-bolt"></i> <span><strong>Rapid Trigger:</strong> Instant reset activation dynamics</span></li>
+                        <li><i class="fa-solid fa-arrows-up-down"></i> <span><strong>Adjustable Actuation:</strong> Ultra fine-tuning (0.1mm - 4.0mm)</span></li>
+                        <li><i class="fa-solid fa-microchip"></i> <span><strong>Lekker Switches:</strong> Linear magnetic linear action feel</span></li>
+                        <li><i class="fa-regular fa-keyboard"></i> <span><strong>60% Layout:</strong> Expanded workspace surface area for mouse movement</span></li>
+                    </ul>
+                </div>
+
+                <button class="pd-add-to-cart" onclick="window.addToCart({
+                    id: 'wooting-60he-v2',
+                    name: 'Wooting 60HE v2',
+                    price: 174.99,
+                    image: 'https://wooting.io/_next/image?url=https%3A%2F%2Fwooting-website.ams3.cdn.digitaloceanspaces.com%2Fproducts%2Fkeyboards%2F60HEv2%2F60he-v2_og-and-split.webp&w=640&q=90'
+                })">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="pd-image-container">
+                <img src="https://wooting.io/_next/image?url=https%3A%2F%2Fwooting-website.ams3.cdn.digitaloceanspaces.com%2Fproducts%2Fkeyboards%2F60HEv2%2F60he-v2_og-and-split.webp&w=640&q=90" alt="Wooting 60HE v2 Product Splitting Profile">
+            </div>
+
+        </section>
+    </main>
+
+    <section class="pd-dark-showcase">
+        <div class="pd-showcase-container">
+            <div class="showcase-block">
+                <div class="showcase-text">
+                    <h2>Rapid Trigger.</h2>
+                    <h3>Eliminate input latency.</h3>
+                    <p>Unlike traditional mechanical switches that require traveling past a physical reset point before resetting, Rapid Trigger dynamically changes the actuation and reset points. Your key activates exactly when you apply downward force, and clears instantly when lifted.</p>
+                </div>
+                <div class="showcase-image">
+                    <img src="https://wooting-website.ams3.cdn.digitaloceanspaces.com/general-assets/wootility/wootility-highlights-v2.webp" alt="Wootility Configuration Showcase">
+                </div>
+            </div>
+
+            <div class="showcase-block reverse">
+                <div class="showcase-text">
+                    <h2>Adjustable Actuation.</h2>
+                    <h3>Your keyboard, your rules.</h3>
+                    <p>Fine-tune individual keys from a responsive 0.1mm height down to a solid 4.0mm bottom-out. Map movement profiles to light actuation steps, and critical ultimate cooldown commands deep down to stop accidental misclicks completely.</p>
+                </div>
+                <div class="showcase-image">
+                    <img src="https://wooting-website.ams3.cdn.digitaloceanspaces.com/blog-posts/wooting-80he-layouts-and-options/thumbnail.webp" alt="Analog Matrix Visuals">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pd-specs">
+        <div class="pd-specs-container">
+            <h2>Technical Specifications</h2>
+            <div class="specs-grid">
+                <div class="spec-item">
+                    <span>Switches</span>
+                    <strong>Lekker Linear60 (Hall Effect Magnetic)</strong>
+                </div>
+                <div class="spec-item">
+                    <span>Layout Form Factor</span>
+                    <strong>60% Compact Design (ANSI / ISO)</strong>
+                </div>
+                <div class="spec-item">
+                    <span>Polling Rate</span>
+                    <strong>1000Hz Ultra Polling (Tachyon Mode)</strong>
+                </div>
+                <div class="spec-item">
+                    <span>Internal Architecture</span>
+                    <strong>Spill-resistant PCBA structural design</strong>
+                </div>
+                <div class="spec-item">
+                    <span>Keycaps</span>
+                    <strong>Premium Double-shot PBT keycaps</strong>
+                </div>
+                <div class="spec-item">
+                    <span>Configuration Software</span>
+                    <strong>Wootility Web Engine (No installation required)</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fa-solid fa-cart-shopping"></i> Your Cart</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div id="cart-items" class="cart-items-container"></div>
+            <div class="cart-summary">
+                <p>Total: <strong id="total-price">$0.00</strong></p>
+                <button class="btn-checkout">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

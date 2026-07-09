@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wooting Keyboards</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="module" src="../js/app.js"></script>
+    <link rel="icon" type="image/x-icon" href="https://wooting-website.ams3.cdn.digitaloceanspaces.com/general-assets/apple-touch-icon.png">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a class="logo" href="home.html">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAJZjJdJtkR9m7j3jKHEfrAJFRiEHoD13-bSFAEup9lPosr4nT8ltmrNs&s=10" style="width: 55px; height: 55px; margin:-20px;" alt="Wooting Keyboards">
+            </a>
+        </div>
+        <div class="header-right">
+            <a href="home.html" class="nav-btn">Home</a>
+            <a href="products.html" class="nav-btn">Products</a>
+            <a href="help.html" class="nav-btn">Support</a>
+        </div>
+        <div class="search-section">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="search-input" placeholder="Search...">
+            </div>
+        </div>
+
+        <div class="header-right">
+            <button id="cart-btn" class="nav-btn cart-btn-wrapper">
+                 <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+            <button id="logout-btn" class="nav-btn logout-btn">
+                Log out
+            </button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        
+        <section class="hero-banner">
+            <img src="https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/60HEv2/60he-v2-og.webp" alt="Wooting Keyboards Banner" class="banner-img">
+            <div class="banner-content">
+                <h2>WOOTING 60HE V2</h2>
+                <p></p>
+                <a href="product-detail.html" class="btn-banner">Learn More</a>
+            </div>
+        </section>
+
+        <section class="products-section" style="max-width: 1200px; margin: 0 auto;">
+            <div class="section-header">
+                <h2 class="section-title-new">Our Keyboards</h2>
+                <a href="#" class="view-all-btn">
+                    <span class="icon-bg"><i class="fa-solid fa-arrow-right"></i></span> View all Keyboards
+                </a>
+            </div>
+            
+            <div id="product-list" class="new-grid-style">
+                <!-- Products will load here -->
+            </div>
+        </section>
+
+        <div class="section-header" style="max-width: 1200px; margin: 0 auto; margin-top: 50px;">
+            <h2 class="section-title-new">Wootility</h2>
+        </div>
+
+        <section class="wootility-section">
+            <div class="wootility-container">
+                <div class="wootility-content">
+                    <h2 class="wootility-title">Wootility v5.</h2>
+                    <h3 class="wootility-subtitle">Create profiles, fine-tune your settings and design RGB effects that completely match your style.</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li class="wootility-desc">Configure all your Wooting features</li>
+                        <li class="wootility-desc">Save settings to your keyboard</li>
+                        <li class="wootility-desc">Fast, lightweight & web-based</li>
+                    </ul>
+                    <a href="https://wootility.io/" class="btn-wootility">Try Wootility Web</a>
+                </div>
+                <div class="wootility-image-wrapper">
+                    <img src="https://wooting-website.ams3.cdn.digitaloceanspaces.com/general-assets/wootility/wootility-highlights-v2.webp" alt="Wootility Web Interface">
+                </div>
+            </div>
+        </section>
+
+        <section class="news-section">
+            <div class="section-header">
+                <h2 class="section-title-new">News & Updates</h2>
+                <a href="#" class="view-all-btn">
+                    <span class="icon-bg"><i class="fa-solid fa-arrow-right"></i></span> Show More
+                </a>
+            </div>
+
+            <div class="news-grid">
+                <div class="news-card">
+                    <img src="https://wooting.io/_next/image?url=https%3A%2F%2Fwooting-website.ams3.cdn.digitaloceanspaces.com%2Fblogpost_game_guides_gd.png&w=3840&q=75" alt="Geometry Dash Guide">
+                    <div class="news-content">
+                        <p class="news-date">July 1, 2026</p>
+                        <h3 class="news-title">Wooting Geometry Dash guide: In-game benefits, settings and pro profiles</h3>
+                        <p class="news-desc">A practical guide to the best Wooting settings for Geometry Dash, including Rapid Trigger, actuation, recommended starting points, pro player profiles, and keyboard recommendations.</p>
+                        <a href="#" class="news-read-more">
+                            <span class="icon-bg-gray"><i class="fa-solid fa-arrow-right"></i></span> Continue reading
+                        </a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <img src="https://wooting.io/_next/image?url=https%3A%2F%2Fwooting-website.ams3.cdn.digitaloceanspaces.com%2Fblog-posts%2Fblogpost_game_guides_valorant.png&w=3840&q=75" alt="Valorant Guide">
+                    <div class="news-content">
+                        <p class="news-date">June 4, 2026</p>
+                        <h3 class="news-title">Wooting Valorant guide: In-game benefits, settings and pro profiles</h3>
+                        <p class="news-desc">Valorant rewards precise movement and accurate timing. This guide explains how Wooting features like Rapid Trigger, adjustable actuation, and Snappy Tappy affect core mechanics such as counter-strafing, peeking, and first-shot accuracy, with recommended settings and pro player profiles to get started.</p>
+                        <a href="#" class="news-read-more">
+                            <span class="icon-bg-gray"><i class="fa-solid fa-arrow-right"></i></span> Continue reading
+                        </a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <img src="https://wooting.io/_next/image?url=https%3A%2F%2Fwooting-website.ams3.cdn.digitaloceanspaces.com%2Fblog-posts%2FTMR%2Fbanner_tmr.png&w=3840&q=75" alt="Hall Effect vs TMR">
+                    <div class="news-content">
+                        <p class="news-date">May 27, 2026</p>
+                        <h3 class="news-title">Hall Effect vs TMR: Pause the funeral</h3>
+                        <p class="news-desc">What actually is TMR, and does it make Hall Effect obsolete? Let's take a closer look.</p>
+                        <a href="#" class="news-read-more">
+                            <span class="icon-bg-gray"><i class="fa-solid fa-arrow-right"></i></span> Continue reading
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main> 
+    
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fa-solid fa-cart-shopping"></i> Your Cart</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div id="cart-items" class="cart-items-container"></div>
+            <div class="cart-summary">
+                <p>Total payment: <strong id="total-price">0đ</strong></p>
+                <button class="btn-checkout">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+<button id="chat-toggle-btn"> <i class="fa-solid fa-comments"></i></button>
+      <div id="chat-popup">
+        <div id="chat-header">AI Chatbot</div>
+        <div id="chat-box" >
+            <!-- Chat ... -->
+        </div>
+        <input type="text" id = "user-input" placeholder="Type your message...">
+        <button id="send-btn">Send</button>
+      </div>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-left">
+                    <div class="newsletter-section">
+                        <h2 class="newsletter-title">From Wooting.<br>With love.</h2>
+                        <p class="newsletter-desc">Product updates, news, and launches.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email address" required>
+                            <button type="button" class="btn-subscribe">Subscribe</button>
+                        </form>
+                    </div>
+                    
+                    <div class="brand-section">
+                        <div class="brand-logo-container">
+                            <h2>Wooting</h2>
+                            <span class="mascot">👻</span>
+                        </div>
+                        <p class="brand-tagline">Challenge the industry with us</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fa-brands fa-discord"></i></a>
+                            <a href="#"><i class="fa-brands fa-reddit-alien"></i></a>
+                            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <div class="link-group">
+                            <h4>Keyboards</h4>
+                            <ul>
+                                <li><a href="#">Wooting 60HE v2</a></li>
+                                <li><a href="#">Wooting 80HE</a></li>
+                                <li><a href="#">Wooting 60HE+</a></li>
+                                <li><a href="#">Wooting 60HE+ Module</a></li>
+                                <li><a href="#">Wooting Two HE</a></li>
+                                <li><a href="#">Wooting Outlet</a></li>
+                            </ul>
+                        </div>
+                        <div class="link-group mt-group">
+                            <h4>Company</h4>
+                            <ul>
+                                <li><a href="#">About Wooting</a></li>
+                                <li><a href="#">Wooting Blog</a></li>
+                                <li><a href="#">Careers <span class="badge">Hiring</span></a></li>
+                                <li><a href="#">Authorised Resellers</a></li>
+                                <li><a href="#">Press & Marketing</a></li>
+                                <li><a href="#">Legal Notice</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="footer-column">
+                        <div class="link-group">
+                            <h4>Other Products</h4>
+                            <ul>
+                                <li><a href="#">Wooting UwU</a></li>
+                                <li><a href="#">Switches</a></li>
+                                <li><a href="#">Cases</a></li>
+                                <li><a href="#">Wrist Rests</a></li>
+                                <li><a href="#">Accessories</a></li>
+                                <li><a href="#">Project Optimum</a></li>
+                            </ul>
+                        </div>
+                        <div class="link-group mt-group">
+                            <h4>Resources</h4>
+                            <ul>
+                                <li><a href="#">Knowledge Base</a></li>
+                                <li><a href="#">Technical Guides</a></li>
+                                <li><a href="#">Quickstart Guides</a></li>
+                                <li><a href="#">Batch Updates</a></li>
+                                <li><a href="#">Wootabase</a></li>
+                                <li><a href="#">Wooting Design Files</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="footer-column">
+                        <div class="link-group">
+                            <h4>Software</h4>
+                            <ul>
+                                <li><a href="#">Wootility Web</a></li>
+                                <li><a href="#">Download Wootility</a></li>
+                                <li><a href="#">Our GitHub</a></li>
+                                <li><a href="#">Wooting Awesomeness</a></li>
+                                <li><a href="#">Analog SDK</a></li>
+                                <li><a href="#">RGB SDK</a></li>
+                            </ul>
+                        </div>
+                        <div class="link-group mt-group">
+                            <h4>Help & Account</h4>
+                            <ul>
+                                <li><a href="#">Your Account</a></li>
+                                <li><a href="#">Your Orders</a></li>
+                                <li><a href="#">Order Status Checker</a></li>
+                                <li><a href="#">Warranty Policy</a></li>
+                                <li><a href="#">Return & Cancellation Policy</a></li>
+                                <li><a href="#">Shipping Policy</a></li>
+                                <li><a href="#">Cancel Order</a></li>
+                                <li><a href="#">Return Order</a></li>
+                                <li><a href="#">Support <span class="badge badge-outline">Get Help</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="copyright">
+                    © 2015 - 2026 Wooting. All rights reserved.
+                </div>
+                <div class="legal-links">
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Cookie Policy</a>
+                    <button class="btn-manage-cookies">Manage Cookies</button>
+                    <span class="region-info"><i class="fa-solid fa-globe"></i> Hanoi, Vietnam</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body> 
+</html>
